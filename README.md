@@ -2,7 +2,7 @@
 
 What I do at a hackathon, in the order I do it, written for someone who has never been to one.
 
-I'm Richard, a founding engineer in London. I went to my first hackathon in April 2026, at Imperial College London, and came second. I kept going, and my profile now says "7x hackathon winner". The list at the bottom has ten of them, with a result only where a public page shows one.
+I'm Richard, a software engineer in London. I went to my first hackathon in April 2026, at Imperial College London, and came second. I kept going, and my profile now says "7x hackathon winner". The list at the bottom has ten of them, with a result only where a public page shows one.
 
 Every tip points at something you can check: a repo, a commit time, a line in a README, or a public page. Commit times are UTC, straight from GitHub. It takes about six minutes to read.
 
